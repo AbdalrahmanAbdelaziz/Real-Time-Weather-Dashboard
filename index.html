@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherSphere | Modern Weather Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.12/css/weather-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="animate__animated animate__fadeInDown">WeatherSphere</h1>
+            <p class="animate__animated animate__fadeIn">Your personal weather companion</p>
+            <div class="search-container animate__animated animate__fadeInUp">
+                <input type="text" id="city-input" placeholder="Search for a city..." class="search-input">
+                <button id="search-btn" class="search-btn" title="Search">
+                    <i class="wi wi-direction-right"></i>
+                </button>
+                <button id="location-btn" class="location-btn" title="Use my location">
+                    <i class="wi wi-gps"></i>
+                </button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div id="loading" class="loading">
+                <div class="spinner"></div>
+                <p>Fetching weather data...</p>
+            </div>
+
+            <div id="error" class="error">
+                <i class="wi wi-alien"></i>
+                <p>Unable to fetch weather data. Please try again.</p>
+            </div>
+
+            <div id="current-weather" class="current-weather">
+                <!-- Current weather will be loaded here -->
+            </div>
+
+            <div class="forecast-container animate__animated animate__fadeIn animate__delay-02s">
+                <h2>3-Day Forecast</h2>
+                <div id="forecast" class="forecast">
+                    <!-- Forecast will be loaded here -->
+                </div>
+            </div>
+
+            <div class="saved-cities animate__animated animate__fadeIn animate__delay-04s">
+                <h2>Saved Locations</h2>
+                <div id="saved-cities-list" class="saved-cities-list">
+                    <!-- Saved cities will be loaded here -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
